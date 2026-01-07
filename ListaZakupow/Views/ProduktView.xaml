@@ -1,0 +1,27 @@
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ListaZakupow.Views.ProduktView">
+
+    <Frame Padding="10" Margin="5" BorderColor="Gray">
+
+        <StackLayout>
+
+            <Label x:Name="NazwaLabel"
+                   FontSize="18">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="Kupione_Tapped"/>
+                </Label.GestureRecognizers>
+            </Label>
+
+            <HorizontalStackLayout Spacing="10">
+
+                <Button Text="-" Clicked="Minus_Clicked"/>
+                <Label x:Name="IloscLabel" VerticalOptions="Center"/>
+                <Button Text="+" Clicked="Plus_Clicked"/>
+                <Button Text="Usuń" Clicked="Usun_Clicked"/>
+
+            </HorizontalStackLayout>
+
+        </StackLayout>
+    </Frame>
+</ContentView>

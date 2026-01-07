@@ -1,0 +1,23 @@
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ListaZakupow.Views.KategoriaView">
+
+    <StackLayout Margin="10" Spacing="10">
+
+        <Label x:Name="NazwaKategoriiLabel"
+               FontSize="22"
+               FontAttributes="Bold"
+               HorizontalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="NazwaKategorii_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Button Text="Dodaj produkt"
+                HorizontalOptions="Fill"
+                Clicked="DodajProdukt_Clicked"/>
+
+        <StackLayout x:Name="ProduktyStack" />
+
+    </StackLayout>
+</ContentView>
